@@ -14,7 +14,7 @@ The Quantum Sensing Apparatus Interface is a GUI application developed to stream
 
 ### Prerequisites
 
-- Python 3.x
+- Python 3.x with Tkinter (bundled with most Python installs)
 - `matplotlib` library (install with `pip install matplotlib`)
 
 ### Installation
@@ -22,19 +22,19 @@ The Quantum Sensing Apparatus Interface is a GUI application developed to stream
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/Aryan-xo/quantum-sensing-interface.git
+    git clone https://github.com/Aryan-xo/GUI_Development.git
     ```
 
 2. Change into the project directory:
 
     ```bash
-    cd quantum-sensing-interface
+    cd GUI_Development
     ```
 
 3. Run the application:
 
     ```bash
-    python main.py
+    python GUI_ProSpace.py
     ```
 
 ## Usage
